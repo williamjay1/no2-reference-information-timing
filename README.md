@@ -1,28 +1,22 @@
 # NO2 reference information timing: reproducible calibration experiments
 
-This source code and complete numerical archive support a retrospective sensor
-calibration study on the public QUANT hourly release. The central question is
-when event-time reference acquisition improves subsequently available outputs
-under specified delivery and sharing contracts. This is not a new estimator,
-prospective deployment, electrode mechanism or field-cost validation.
+Version 1.1.0 adds the revision's same-budget calibration and reference
+access comparisons. The revision directory includes the analysis code, archived
+squared errors, per-device summaries, Kalman filter controls, and a stand-alone check
+of the main revision tables. The broader retrospective study uses QUANT and
+four separate transfer data sources. See [the revision guide](revision/README.md)
+for offline commands, measurement attribution, and full replay requirements.
 
-Public source: https://github.com/williamjay1/no2-reference-information-timing
+The public [QUANT measurement release](https://doi.org/10.5281/zenodo.10775692)
+provides the original hourly data. The [v1.0.0 source snapshot](https://doi.org/10.5281/zenodo.23085837)
+records the initial software. For prepared QUANT inputs, original predictions
+and calendars, download the [complete original numerical archive](https://github.com/williamjay1/no2-reference-information-timing/releases/download/v0.6.0/revision6_reproduction.zip)
+under GitHub release v0.6.0. Its
+[SHA-256 file](https://github.com/williamjay1/no2-reference-information-timing/releases/download/v0.6.0/revision6_reproduction.zip.sha256)
+is provided alongside it.
 
-The complete numerical archive is the `revision6_reproduction.zip` asset for
-release v0.6.0. The source checkout is deliberately lightweight; download the
-complete archive from the repository's Releases section before running numerical
-verification. DOI 10.5281/zenodo.10775692 identifies the source QUANT dataset,
-not this paper or software. No software DOI or accepted publication identifier
-is claimed. The archive's README and protocol preserve their pre-publication
-creation state; this repository supplies the current public location.
+## Original QUANT reconstruction
 
-## Two delivery layers
-
-The `revision6_publication_staging` source tree is small and suitable for a code
-repository. It contains scientific programs, protocols, attribution and selected
-summary tables, but no saved prediction archives or Parquet data. For numerical
-validation and full execution use the **complete** `revision6_reproduction`
-release archive. This is the computational package, not merely the figure files.
 Hydrate a source checkout with a locally available complete release:
 
 ```text

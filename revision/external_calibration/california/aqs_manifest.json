@@ -1,0 +1,14 @@
+[
+  {
+    "name": "hourly_42602_2017.zip",
+    "bytes": 28235323,
+    "source": "https://aqs.epa.gov/aqsweb/airdata/hourly_42602_2017.zip",
+    "sha256": "b1b9b7a2c28a82f184cffff55760312c2152d04cc2ffbf2c9dc6193c7b1826da"
+  },
+  {
+    "name": "hourly_42602_2018.zip",
+    "bytes": 28204716,
+    "source": "https://aqs.epa.gov/aqsweb/airdata/hourly_42602_2018.zip",
+    "sha256": "438d1a8dc6aacc7349181de146009d0b2d97ce45dbdb9c547d9ecdb21e54ada9"
+  }
+]

@@ -1,0 +1,9 @@
+# Reference access after arrival
+
+Run `python -B availability.py` from this directory to verify `results/availability.csv`. Use `python -B availability.py --out audit.csv` to create a fresh table. Both commands use the distributed query and loss records and `results/added_losses.parquet`. No original panels are needed.
+
+D denotes delay aware scheduling and P periodic requests. A quota of 48 attempted reference hours applies to each complete 672 hour station service block. Devices can arrive after a block has begun. Each row counts the station requests at device ages 0 through 671, including the arrival hour. These overlapping device counts must not be added to estimate the station budget. The ranges across 33 first transfers were 0 to 54 for D and 39 to 48 for P.
+
+First attempt age counts elapsed hours to the first requested event during the visit, including events beyond age 671. The in-time counts include events that could affect the last scored output under the 73 hour minimum age. Released counts additionally require an available station reference. A private innovation needs a valid device reading at the same event. Hours without private history count scored outputs where that device had yet to supply a usable released pair. The minimum common history counts available station innovations across scored outputs, capped at 24.
+
+At Rouen, ASE12 and ASE4 first encountered a D request at ages 789 and 713 hours, respectively. Neither had a postarrival request during the first 672 hours. Their full and private offset predictions consequently retained the source mapping throughout all 502 and 500 scored hours. At every scored hour the common estimator could use 24 innovations from events preceding their arrival. On P, each device encountered 48 requests with references released in time. Both devices remain in the comparison.

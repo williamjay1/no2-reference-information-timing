@@ -1,0 +1,69 @@
+calendar_id,forecast_row,study,physical_id,origin,site,source_channel,target_channel,source_init_pairs,origin_start,target_start,origin_to_destination_days,unit
+Rouen|Rouen-QDP|transport|1,0,Rouen,Rouen::ASE10,Rouen-SUD3,Rouen-QDP,ASE10-1,ASE10-3,331,2021-10-20 14:00:00,2021-12-01 16:00:00,42.083333333333336,ug/m3
+Rouen|Rouen-QDP|transport|1,4,Rouen,Rouen::ASE13,Rouen-QDP,Rouen-QDP,ASE13-1,ASE13-5,324,2021-11-05 10:00:00,2022-01-24 13:00:00,80.125,ug/m3
+Rouen|Rouen-QDP|transport|1,5,Rouen,Rouen::ASE4,Rouen-SUD3,Rouen-QDP,ASE4-1,ASE4-3,302,2021-10-21 09:00:00,2021-12-13 11:00:00,53.083333333333336,ug/m3
+Rouen|Rouen-QDP|transport|1,6,Rouen,Rouen::ASE5,Rouen-SUD3,Rouen-QDP,ASE5-1,ASE5-3,307,2021-10-20 13:00:00,2022-01-24 13:00:00,96.0,ug/m3
+Rouen|Rouen-SUD3|transport|1,1,Rouen,Rouen::ASE10,Rouen-SUD3,Rouen-SUD3,ASE10-1,ASE10-5,331,2021-10-20 14:00:00,2022-01-24 12:00:00,95.91666666666667,ug/m3
+Rouen|Rouen-SUD3|transport|1,2,Rouen,Rouen::ASE12,Rouen-QDP,Rouen-SUD3,ASE12-1,ASE12-3,311,2021-10-25 14:00:00,2021-12-13 10:00:00,48.833333333333336,ug/m3
+Rouen|Rouen-SUD3|transport|1,3,Rouen,Rouen::ASE13,Rouen-QDP,Rouen-SUD3,ASE13-1,ASE13-3,324,2021-11-05 10:00:00,2021-12-02 15:00:00,27.208333333333332,ug/m3
+Rouen|Rouen-SUD3|transport|1,7,Rouen,Rouen::ASE7,Rouen-QDP,Rouen-SUD3,ASE7-1,ASE7-3,335,2021-10-26 10:00:00,2022-01-24 12:00:00,90.08333333333333,ug/m3
+California_MetaSense|Donovan|transport|1,8,California_MetaSense,California_MetaSense::Board11,Shafter,Donovan,Round2,Round3,312,2017-09-29 04:00:00,2017-10-24 20:00:00,25.666666666666668,ppb
+California_MetaSense|Donovan|transport|1,10,California_MetaSense,California_MetaSense::Board12,Shafter,Donovan,Round2,Round3,312,2017-09-29 04:00:00,2017-10-24 20:00:00,25.666666666666668,ppb
+California_MetaSense|Donovan|transport|1,12,California_MetaSense,California_MetaSense::Board13,Shafter,Donovan,Round2,Round3,312,2017-09-29 04:00:00,2017-10-24 20:00:00,25.666666666666668,ppb
+California_MetaSense|Donovan|transport|2,16,California_MetaSense,California_MetaSense::Board17,El Cajon,Donovan,Round2,Round4,291,2017-09-26 17:00:00,2018-01-25 20:00:00,121.125,ppb
+California_MetaSense|Donovan|transport|2,19,California_MetaSense,California_MetaSense::Board19,El Cajon,Donovan,Round2,Round4,291,2017-09-26 17:00:00,2018-01-25 20:00:00,121.125,ppb
+California_MetaSense|Donovan|transport|2,22,California_MetaSense,California_MetaSense::Board21,El Cajon,Donovan,Round2,Round4,291,2017-09-26 17:00:00,2018-01-25 20:00:00,121.125,ppb
+California_MetaSense|El Cajon|transport|1,9,California_MetaSense,California_MetaSense::Board11,Shafter,El Cajon,Round2,Round4,312,2017-09-29 04:00:00,2017-12-14 19:00:00,76.625,ppb
+California_MetaSense|El Cajon|transport|1,11,California_MetaSense,California_MetaSense::Board12,Shafter,El Cajon,Round2,Round4,312,2017-09-29 04:00:00,2017-12-14 19:00:00,76.625,ppb
+California_MetaSense|El Cajon|transport|1,13,California_MetaSense,California_MetaSense::Board13,Shafter,El Cajon,Round2,Round4,312,2017-09-29 04:00:00,2017-12-14 19:00:00,76.625,ppb
+California_MetaSense|Shafter|transport|1,14,California_MetaSense,California_MetaSense::Board15,El Cajon,Shafter,Round3,Round4,285,2017-10-27 00:00:00,2017-12-21 18:00:00,55.75,ppb
+California_MetaSense|Shafter|transport|1,15,California_MetaSense,California_MetaSense::Board17,El Cajon,Shafter,Round2,Round3,291,2017-09-26 17:00:00,2017-10-19 22:00:00,23.208333333333332,ppb
+California_MetaSense|Shafter|transport|1,17,California_MetaSense,California_MetaSense::Board18,El Cajon,Shafter,Round3,Round4,285,2017-10-27 00:00:00,2017-12-21 18:00:00,55.75,ppb
+California_MetaSense|Shafter|transport|1,18,California_MetaSense,California_MetaSense::Board19,El Cajon,Shafter,Round2,Round3,291,2017-09-26 17:00:00,2017-10-19 22:00:00,23.208333333333332,ppb
+California_MetaSense|Shafter|transport|1,20,California_MetaSense,California_MetaSense::Board20,El Cajon,Shafter,Round3,Round4,285,2017-10-27 00:00:00,2017-12-21 18:00:00,55.75,ppb
+California_MetaSense|Shafter|transport|1,21,California_MetaSense,California_MetaSense::Board21,El Cajon,Shafter,Round2,Round3,291,2017-09-26 17:00:00,2017-10-19 22:00:00,23.208333333333332,ppb
+SensEURCity|ANT_REF_AL01|transport|1,41,SensEURCity,SensEURCity::4065DA,ANT_REF_R801,ANT_REF_AL01,First_Col,Deployment,290,2020-04-02 13:00:00,2020-06-17 11:00:00,75.91666666666667,ppb
+SensEURCity|ANT_REF_M802|transport|1,44,SensEURCity,SensEURCity::4065EA,ANT_REF_R801,ANT_REF_M802,First_Col,Deployment,293,2020-04-03 10:00:00,2020-06-17 12:00:00,75.08333333333333,ppb
+SensEURCity|ANT_REF_R801|transport|1,40,SensEURCity,SensEURCity::4065D0,ANT_REF_R804,ANT_REF_R801,Pilot_Study,First_Col,322,2020-02-19 13:00:00,2020-03-26 13:00:00,36.0,ppb
+SensEURCity|ANT_REF_R801|transport|2,24,SensEURCity,SensEURCity::4043A7,ANT_REF_R801,ANT_REF_R801,First_Col,Second_Col,290,2020-04-02 11:00:00,2021-02-17 13:00:00,321.0833333333333,ppb
+SensEURCity|ANT_REF_R801|transport|2,26,SensEURCity,SensEURCity::4043AE,ANT_REF_R801,ANT_REF_R801,First_Col,Second_Col,291,2020-04-02 13:00:00,2021-02-17 12:00:00,320.9583333333333,ppb
+SensEURCity|ANT_REF_R801|transport|2,28,SensEURCity,SensEURCity::4047D7,ANT_REF_R801,ANT_REF_R801,First_Col,Second_Col,292,2020-04-03 10:00:00,2021-02-17 13:00:00,320.125,ppb
+SensEURCity|ANT_REF_R801|transport|2,30,SensEURCity,SensEURCity::40499F,ANT_REF_R801,ANT_REF_R801,First_Col,Second_Col,289,2020-04-02 09:00:00,2021-02-17 13:00:00,321.1666666666667,ppb
+SensEURCity|ANT_REF_R801|transport|2,32,SensEURCity,SensEURCity::4049A6,ANT_REF_R801,ANT_REF_R801,First_Col,Second_Col,285,2020-04-03 13:00:00,2021-02-17 13:00:00,320.0,ppb
+SensEURCity|ANT_REF_R801|transport|2,37,SensEURCity,SensEURCity::40642B,ANT_REF_R801,ANT_REF_R801,First_Col,Second_Col,292,2020-04-03 10:00:00,2021-02-17 12:00:00,320.0833333333333,ppb
+SensEURCity|ANT_REF_R801|transport|2,42,SensEURCity,SensEURCity::4065DA,ANT_REF_R801,ANT_REF_R801,First_Col,Second_Col,290,2020-04-02 13:00:00,2021-02-18 12:00:00,321.9583333333333,ppb
+SensEURCity|ANT_REF_R801|transport|2,45,SensEURCity,SensEURCity::4065EA,ANT_REF_R801,ANT_REF_R801,First_Col,Second_Col,293,2020-04-03 10:00:00,2021-02-17 12:00:00,320.0833333333333,ppb
+SensEURCity|ANT_REF_R801|transport|2,47,SensEURCity,SensEURCity::4067B3,ANT_REF_R801,ANT_REF_R801,First_Col,Second_Col,290,2020-04-02 12:00:00,2021-02-17 12:00:00,321.0,ppb
+SensEURCity|ANT_REF_R801|transport|2,49,SensEURCity,SensEURCity::4067BD,ANT_REF_R801,ANT_REF_R801,First_Col,Second_Col,289,2020-04-02 10:00:00,2021-02-17 11:00:00,321.0416666666667,ppb
+SensEURCity|ANT_REF_R802|transport|1,23,SensEURCity,SensEURCity::4043A7,ANT_REF_R801,ANT_REF_R802,First_Col,Deployment,290,2020-04-02 11:00:00,2020-06-18 08:00:00,76.875,ppb
+SensEURCity|ANT_REF_R802|transport|1,31,SensEURCity,SensEURCity::4049A6,ANT_REF_R801,ANT_REF_R802,First_Col,Deployment,285,2020-04-03 13:00:00,2020-06-18 13:00:00,76.0,ppb
+SensEURCity|ANT_REF_R803|transport|1,48,SensEURCity,SensEURCity::4067BD,ANT_REF_R801,ANT_REF_R803,First_Col,Deployment,289,2020-04-02 10:00:00,2020-06-17 09:00:00,75.95833333333333,ppb
+SensEURCity|ANT_REF_R804|transport|1,25,SensEURCity,SensEURCity::4043AE,ANT_REF_R801,ANT_REF_R804,First_Col,Deployment,291,2020-04-02 13:00:00,2020-06-18 10:00:00,76.875,ppb
+SensEURCity|ANT_REF_R804|transport|1,29,SensEURCity,SensEURCity::40499F,ANT_REF_R801,ANT_REF_R804,First_Col,Deployment,289,2020-04-02 09:00:00,2020-06-18 09:00:00,77.0,ppb
+SensEURCity|ANT_REF_R805|transport|1,46,SensEURCity,SensEURCity::4067B3,ANT_REF_R801,ANT_REF_R805,First_Col,Deployment,290,2020-04-02 12:00:00,2020-06-18 10:00:00,76.91666666666667,ppb
+SensEURCity|ANT_REF_R811|transport|1,36,SensEURCity,SensEURCity::40642B,ANT_REF_R801,ANT_REF_R811,First_Col,Deployment,292,2020-04-03 10:00:00,2020-06-17 12:00:00,75.08333333333333,ppb
+SensEURCity|ANT_REF_R817|transport|1,27,SensEURCity,SensEURCity::4047D7,ANT_REF_R801,ANT_REF_R817,First_Col,Deployment,292,2020-04-03 10:00:00,2020-06-18 11:00:00,76.04166666666667,ppb
+SensEURCity|OSL_REF_BJV|transport|1,38,SensEURCity,SensEURCity::40642E,OSL_REF_KVN,OSL_REF_BJV,Pilot_Study+First_Col,Deployment,272,2020-03-19 13:00:00,2020-11-19 12:00:00,244.95833333333334,ppb
+SensEURCity|OSL_REF_BRS|transport|1,62,SensEURCity,SensEURCity::64E9C5,OSL_REF_KVN,OSL_REF_BRS,First_Col,Deployment,327,2020-09-11 10:00:00,2020-11-19 15:00:00,69.20833333333333,ppb
+SensEURCity|OSL_REF_BRS|transport|1,65,SensEURCity,SensEURCity::65063E,OSL_REF_KVN,OSL_REF_BRS,First_Col,Deployment,327,2020-09-11 10:00:00,2020-11-19 13:00:00,69.125,ppb
+SensEURCity|OSL_REF_HJO|transport|1,60,SensEURCity,SensEURCity::64CB6D,OSL_REF_KVN,OSL_REF_HJO,First_Col,Deployment,327,2020-09-11 09:00:00,2020-11-04 09:00:00,54.0,ppb
+SensEURCity|OSL_REF_KVN|transport|1,39,SensEURCity,SensEURCity::40642E,OSL_REF_KVN,OSL_REF_KVN,Pilot_Study+First_Col,Second_Col,272,2020-03-19 13:00:00,2021-03-12 08:00:00,357.7916666666667,ppb
+SensEURCity|OSL_REF_KVN|transport|1,51,SensEURCity,SensEURCity::40817F,OSL_REF_KVN,OSL_REF_KVN,First_Col,Second_Col,328,2020-09-11 10:00:00,2021-03-10 11:00:00,180.04166666666666,ppb
+SensEURCity|OSL_REF_KVN|transport|1,61,SensEURCity,SensEURCity::64CB6D,OSL_REF_KVN,OSL_REF_KVN,First_Col,Second_Col,327,2020-09-11 09:00:00,2021-03-10 11:00:00,180.08333333333334,ppb
+SensEURCity|OSL_REF_KVN|transport|1,63,SensEURCity,SensEURCity::64E9C5,OSL_REF_KVN,OSL_REF_KVN,First_Col,Second_Col,327,2020-09-11 10:00:00,2021-03-10 14:00:00,180.16666666666666,ppb
+SensEURCity|OSL_REF_KVN|transport|1,64,SensEURCity,SensEURCity::64FD11,OSL_REF_BJV,OSL_REF_KVN,Deployment,Second_Col,129,2020-11-19 12:00:00,2021-03-12 08:00:00,112.83333333333333,ppb
+SensEURCity|OSL_REF_KVN|transport|1,66,SensEURCity,SensEURCity::65063E,OSL_REF_KVN,OSL_REF_KVN,First_Col,Second_Col,327,2020-09-11 10:00:00,2021-03-10 14:00:00,180.16666666666666,ppb
+SensEURCity|OSL_REF_SMS|transport|1,50,SensEURCity,SensEURCity::40817F,OSL_REF_KVN,OSL_REF_SMS,First_Col,Deployment,328,2020-09-11 10:00:00,2020-11-19 14:00:00,69.16666666666667,ppb
+SensEURCity|ZAG_REF_IMI|transport|1,33,SensEURCity,SensEURCity::406414,ZAG_REF_PESC,ZAG_REF_IMI,Pilot_Study,First_Col,313,2020-03-23 10:00:00,2020-05-27 15:00:00,65.20833333333333,ppb
+SensEURCity|ZAG_REF_IMI|transport|2,35,SensEURCity,SensEURCity::406414,ZAG_REF_PESC,ZAG_REF_IMI,Pilot_Study,Second_Col,313,2020-03-23 10:00:00,2021-02-16 14:00:00,330.1666666666667,ppb
+SensEURCity|ZAG_REF_IMI|transport|2,53,SensEURCity,SensEURCity::428164,ZAG_REF_IMI,ZAG_REF_IMI,First_Col,Second_Col,308,2020-05-18 13:00:00,2021-03-02 12:00:00,287.9583333333333,ppb
+SensEURCity|ZAG_REF_IMI|transport|2,55,SensEURCity,SensEURCity::42816D,ZAG_REF_IMI,ZAG_REF_IMI,First_Col,Second_Col,318,2020-05-21 11:00:00,2021-02-19 12:00:00,274.0416666666667,ppb
+SensEURCity|ZAG_REF_IMI|transport|2,57,SensEURCity,SensEURCity::648157,ZAG_REF_IMI,ZAG_REF_IMI,First_Col,Second_Col,319,2020-05-22 13:00:00,2021-02-24 13:00:00,278.0,ppb
+SensEURCity|ZAG_REF_IMI|transport|2,59,SensEURCity,SensEURCity::64C225,ZAG_REF_IMI,ZAG_REF_IMI,First_Col,Second_Col,312,2020-05-18 13:00:00,2021-03-02 12:00:00,287.9583333333333,ppb
+SensEURCity|ZAG_REF_JANK|transport|1,54,SensEURCity,SensEURCity::42816D,ZAG_REF_IMI,ZAG_REF_JANK,First_Col,Deployment,318,2020-05-21 11:00:00,2020-10-21 11:00:00,153.0,ppb
+SensEURCity|ZAG_REF_PESC|transport|1,34,SensEURCity,SensEURCity::406414,ZAG_REF_PESC,ZAG_REF_PESC,Pilot_Study,Deployment,313,2020-03-23 10:00:00,2020-07-09 11:00:00,108.04166666666667,ppb
+SensEURCity|ZAG_REF_ZAG1|transport|1,52,SensEURCity,SensEURCity::428164,ZAG_REF_IMI,ZAG_REF_ZAG1,First_Col,Deployment,308,2020-05-18 13:00:00,2020-07-15 09:00:00,57.833333333333336,ppb
+SensEURCity|ZAG_REF_ZAG2|transport|1,56,SensEURCity,SensEURCity::648157,ZAG_REF_IMI,ZAG_REF_ZAG2,First_Col,Deployment,319,2020-05-22 13:00:00,2020-09-14 09:00:00,114.83333333333333,ppb
+SensEURCity|ZAG_REF_ZAG3|transport|1,58,SensEURCity,SensEURCity::64C225,ZAG_REF_IMI,ZAG_REF_ZAG3,First_Col,Deployment,312,2020-05-18 13:00:00,2020-07-15 10:00:00,57.875,ppb
+Prague_TURDATA|Legerova|transport|1,67,Prague_TURDATA,Prague_TURDATA::S4,Libus,Legerova,origin,traffic,316,2021-12-16 08:00:00,2022-03-24 01:00:00,97.70833333333333,ppb
+Prague_TURDATA|Libus|transport|1,68,Prague_TURDATA,Prague_TURDATA::S4,Libus,Libus,origin,return,316,2021-12-16 08:00:00,2023-05-09 12:00:00,509.1666666666667,ppb

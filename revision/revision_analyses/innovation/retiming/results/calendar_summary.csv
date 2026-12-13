@@ -1,0 +1,6 @@
+cohort,site,windows,moved,offered_choice,paid_hours,bounded_mean_shift,maximum_shift,runtime_seconds
+original,Manchester,68,22,63,807,3.7058823529411766,24,8.262213099980727
+original,London,40,21,40,450,5.4,24,0.21740400011185557
+original,York,76,45,76,912,6.473684210526316,24,0.39647840010002255
+transfer,London,42,4,42,482,1.4285714285714286,18,0.3830013000406325
+transfer,York,40,12,40,461,4.05,18,0.3492184999631718

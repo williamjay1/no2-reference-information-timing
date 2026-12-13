@@ -1,0 +1,40 @@
+﻿study,physical_id,origin,site,target_start,unit,common_hours,evaluable,schedule_prediction,lower_error_schedule,schedule_correct,update_prediction,lower_error_update,update_correct,RMSE_P,RMSE_D,RMSE_shared_offset,RMSE_clock,field_reason
+California_MetaSense,California_MetaSense::Board11,Shafter,Donovan,2017-10-24 20:00:00,ppb,474,True,H240,periodic,no,full device update,full device update,yes,8.748693,10.352299,11.782596,10.697581,
+California_MetaSense,California_MetaSense::Board12,Shafter,Donovan,2017-10-24 20:00:00,ppb,474,True,H240,periodic,no,full device update,full device update,yes,10.124500,11.752109,12.450582,10.697581,
+California_MetaSense,California_MetaSense::Board13,Shafter,Donovan,2017-10-24 20:00:00,ppb,474,True,H240,periodic,no,full device update,full device update,yes,10.843287,11.774269,13.188603,10.697581,
+California_MetaSense,California_MetaSense::Board15,El Cajon,Shafter,2017-12-21 18:00:00,ppb,467,True,H240,periodic,no,full device update,full device update,yes,6.295150,6.647059,8.542819,7.951386,
+California_MetaSense,California_MetaSense::Board17,El Cajon,Shafter,2017-10-19 22:00:00,ppb,465,True,H240,H240,yes,full device update,full device update,yes,9.744756,8.889305,9.571041,7.213035,
+California_MetaSense,California_MetaSense::Board18,El Cajon,Shafter,2017-12-21 18:00:00,ppb,483,True,H240,periodic,no,full device update,full device update,yes,6.585929,6.923422,8.267992,8.157971,
+California_MetaSense,California_MetaSense::Board19,El Cajon,Shafter,2017-10-19 22:00:00,ppb,465,True,H240,H240,yes,full device update,full device update,yes,9.540338,9.054729,9.701845,7.213035,
+California_MetaSense,California_MetaSense::Board20,El Cajon,Shafter,2017-12-21 18:00:00,ppb,483,True,H240,H240,yes,full device update,full device update,yes,7.492785,7.345984,8.782868,8.157971,
+California_MetaSense,California_MetaSense::Board21,El Cajon,Shafter,2017-10-19 22:00:00,ppb,465,True,H240,H240,yes,full device update,full device update,yes,9.240572,9.056980,9.719562,7.213035,
+Prague_TURDATA,Prague_TURDATA::S4,Libus,Legerova,2022-03-24 01:00:00,ppb,0,False,H240,unscored,,full device update,unscored,,,,,,under 168 common field hours
+Rouen,Rouen::ASE10,Rouen-SUD3,Rouen-QDP,2021-12-01 16:00:00,ug/m3,500,True,H240,H240,yes,full device update,full device update,yes,5.525042,3.952817,7.962361,19.520774,
+Rouen,Rouen::ASE4,Rouen-SUD3,Rouen-QDP,2021-12-13 11:00:00,ug/m3,500,True,H240,periodic,no,full device update,shared offset,no,5.167331,8.792165,8.083115,22.432030,
+Rouen,Rouen::ASE5,Rouen-SUD3,Rouen-QDP,2022-01-24 13:00:00,ug/m3,456,True,H240,periodic,no,shared offset,full device update,no,9.989600,11.008293,11.391633,24.130676,
+Rouen,Rouen::ASE12,Rouen-QDP,Rouen-SUD3,2021-12-13 10:00:00,ug/m3,502,True,H240,periodic,no,full device update,shared offset,no,5.789194,7.641890,7.134902,26.898488,
+Rouen,Rouen::ASE13,Rouen-QDP,Rouen-SUD3,2021-12-02 15:00:00,ug/m3,467,True,H240,periodic,no,full device update,shared offset,no,5.231289,6.633285,6.349891,24.109901,
+Rouen,Rouen::ASE7,Rouen-QDP,Rouen-SUD3,2022-01-24 12:00:00,ug/m3,476,True,H240,H240,yes,shared offset,shared offset,yes,9.038589,8.059433,5.819378,35.617537,
+SensEURCity,SensEURCity::4065DA,ANT_REF_R801,ANT_REF_AL01,2020-06-17 11:00:00,ppb,487,True,H240,H240,yes,full device update,shared offset,no,8.274627,6.804351,6.534068,9.843361,
+SensEURCity,SensEURCity::4065EA,ANT_REF_R801,ANT_REF_M802,2020-06-17 12:00:00,ppb,489,True,H240,periodic,no,full device update,full device update,yes,7.179834,7.563844,8.978952,8.599455,
+SensEURCity,SensEURCity::4065D0,ANT_REF_R804,ANT_REF_R801,2020-03-26 13:00:00,ppb,456,True,H240,periodic,no,full device update,shared offset,no,6.484418,7.317740,6.189327,11.359706,
+SensEURCity,SensEURCity::4065E3,ANT_REF_R802,ANT_REF_R801,2020-03-26 10:00:00,ppb,0,False,H240,unscored,,full device update,unscored,,,,,,fewer than 72 paired source measurements or unlinked source
+SensEURCity,SensEURCity::4043A7,ANT_REF_R801,ANT_REF_R802,2020-06-18 08:00:00,ppb,491,True,H240,H240,yes,full device update,full device update,yes,9.739462,9.239721,14.871450,9.770158,
+SensEURCity,SensEURCity::4049A6,ANT_REF_R801,ANT_REF_R802,2020-06-18 13:00:00,ppb,490,True,H240,periodic,no,full device update,full device update,yes,4.146162,4.201376,6.628807,9.743804,
+SensEURCity,SensEURCity::4067BD,ANT_REF_R801,ANT_REF_R803,2020-06-17 09:00:00,ppb,482,True,H240,H240,yes,full device update,full device update,yes,8.039880,6.927371,7.618917,7.362554,
+SensEURCity,SensEURCity::4043AE,ANT_REF_R801,ANT_REF_R804,2020-06-18 10:00:00,ppb,494,True,H240,H240,yes,full device update,full device update,yes,5.371942,5.175118,6.355395,9.047988,
+SensEURCity,SensEURCity::40499F,ANT_REF_R801,ANT_REF_R804,2020-06-18 09:00:00,ppb,494,True,H240,periodic,no,full device update,full device update,yes,4.879602,5.452309,7.634324,9.056118,
+SensEURCity,SensEURCity::4067B3,ANT_REF_R801,ANT_REF_R805,2020-06-18 10:00:00,ppb,478,True,H240,H240,yes,full device update,shared offset,no,7.990433,7.179911,6.465908,7.315252,
+SensEURCity,SensEURCity::40642B,ANT_REF_R801,ANT_REF_R811,2020-06-17 12:00:00,ppb,486,True,H240,periodic,no,full device update,shared offset,no,5.359176,6.062065,4.814776,6.389634,
+SensEURCity,SensEURCity::4047D7,ANT_REF_R801,ANT_REF_R817,2020-06-18 11:00:00,ppb,448,True,H240,H240,yes,full device update,full device update,yes,5.548718,4.647075,6.849237,5.803812,
+SensEURCity,SensEURCity::40642E,OSL_REF_KVN,OSL_REF_BJV,2020-11-19 12:00:00,ppb,129,False,H240,unscored,,shared offset,unscored,,,,,,under 168 common field hours
+SensEURCity,SensEURCity::64E9C5,OSL_REF_KVN,OSL_REF_BRS,2020-11-19 15:00:00,ppb,499,True,H240,H240,yes,full device update,full device update,yes,3.684088,2.208862,5.003960,8.921701,
+SensEURCity,SensEURCity::65063E,OSL_REF_KVN,OSL_REF_BRS,2020-11-19 13:00:00,ppb,499,True,H240,H240,yes,full device update,full device update,yes,3.161508,1.912212,5.925346,9.032161,
+SensEURCity,SensEURCity::64CB6D,OSL_REF_KVN,OSL_REF_HJO,2020-11-04 09:00:00,ppb,500,True,H240,H240,yes,full device update,full device update,yes,4.001354,2.740465,7.474916,13.112310,
+SensEURCity,SensEURCity::64FD11,OSL_REF_BJV,OSL_REF_KVN,2021-03-12 08:00:00,ppb,455,True,H240,periodic,no,full device update,full device update,yes,3.991734,4.346517,4.880865,8.084266,
+SensEURCity,SensEURCity::40817F,OSL_REF_KVN,OSL_REF_SMS,2020-11-19 14:00:00,ppb,499,True,H240,H240,yes,shared offset,full device update,no,4.523373,3.131993,7.142494,7.603477,
+SensEURCity,SensEURCity::406414,ZAG_REF_PESC,ZAG_REF_IMI,2020-05-27 15:00:00,ppb,0,False,H240,unscored,,full device update,unscored,,,,,,under 168 common field hours
+SensEURCity,SensEURCity::42816D,ZAG_REF_IMI,ZAG_REF_JANK,2020-10-21 11:00:00,ppb,0,False,H240,unscored,,shared offset,unscored,,,,,,under 168 common field hours
+SensEURCity,SensEURCity::428164,ZAG_REF_IMI,ZAG_REF_ZAG1,2020-07-15 09:00:00,ppb,484,True,H240,H240,yes,full device update,full device update,yes,6.552089,6.170761,9.225310,7.332011,
+SensEURCity,SensEURCity::648157,ZAG_REF_IMI,ZAG_REF_ZAG2,2020-09-14 09:00:00,ppb,92,False,H240,unscored,,full device update,unscored,,,,,,under 168 common field hours
+SensEURCity,SensEURCity::64C225,ZAG_REF_IMI,ZAG_REF_ZAG3,2020-07-15 10:00:00,ppb,503,True,H240,H240,yes,full device update,full device update,yes,5.410028,5.244706,6.390539,5.063857,

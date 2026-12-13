@@ -1,0 +1,122 @@
+[
+  {
+    "source": "MetaSenseData/LICENSE",
+    "bytes": 1744,
+    "git_blob": "702b0c3e3859f76ad3bebaa2578458df8b3af95e",
+    "sha256": "d067cf9bf3868936fa472787fd572a4d65413bccf747f4806a42f13687afb471"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Deployment Configuration.xlsx",
+    "bytes": 6127,
+    "git_blob": "c2b8ee50c06b5b4d2efb120fb3ace9d15426b72e",
+    "sha256": "1316eafb11713102a8e2160156a19e8f59b2dcc9bd44533b1b3883baabeeacea"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/Donovan_Round1.zip",
+    "bytes": 9352077,
+    "git_blob": "a698b23a6555e97d0678e8b8a38c607a46acc80f",
+    "sha256": "6e875e6fc4d1162996121aa40d1fcd13450e3e3c4e6514be8de05f7c7f29cfac"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/Donovan_Round2.zip",
+    "bytes": 16825222,
+    "git_blob": "68f436b768d6f7cda73760c8b4583400e02ff8ee",
+    "sha256": "421f82f4f3056055cee9e4a1a7e0490c39c27313e16c6ded979ae67fd102d929"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/Donovan_Round3.zip",
+    "bytes": 48065815,
+    "git_blob": "f03677751d168c9fb5a598d96c3d3ebd079a1f39",
+    "sha256": "bd97a498c577e6bb577f7f3e103168727165a09d6971f5e9e88bde1104dc7e2d"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/Donovan_Round4.zip",
+    "bytes": 40219045,
+    "git_blob": "4f914dc9f2b7320b61828192269bc14f67a09e56",
+    "sha256": "63e53c892bc9f666fe17bb131a792c300638f81f281942bf22e7b2bc997dde80"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/El_Cajon_Round1.zip",
+    "bytes": 13626541,
+    "git_blob": "d7f992343073b5d4082fc074c56c92ff0e22b623",
+    "sha256": "17c7fde25ec9048ba44547b1c94270cfe910ea5b9c6ba4f19099cad4a9fb0a4b"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/El_Cajon_Round2.zip",
+    "bytes": 23176983,
+    "git_blob": "6ef2b9a31e08b002b0bf3290349bf677ec23975a",
+    "sha256": "204bbe2cd8698281dc194b26caa237059652b4e8b15ca521b12fa22162abe4d3"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/El_Cajon_Round3.zip",
+    "bytes": 52905570,
+    "git_blob": "2f3c9175c3a853914c605d3b420b01dc7645cd55",
+    "sha256": "c3fc1815e413e4e7b5d77d3e426572c62a3c3f07fddb7306f6c13637100be926"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/El_Cajon_Round4.zip",
+    "bytes": 57904349,
+    "git_blob": "8b0efdce7e80eba6237f881d7176f293cce6abb7",
+    "sha256": "039edb08ea242bbae2ea040ce8eebd6d60ca3c6d3c5bdd1dd78bae05f513ec75"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/Shafter_Round1.zip",
+    "bytes": 6302732,
+    "git_blob": "34f8bcd46a25d16241866a51fcfcd73087843fe2",
+    "sha256": "06dd2a8f5fcab47de5af3296775106d0c4dc5a7923288db26bd3c380e4aa8112"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/Shafter_Round2.zip",
+    "bytes": 21407536,
+    "git_blob": "8f4a150abe9f88ebb0e2f0e5bb1222eaf4a9557b",
+    "sha256": "eccb336c9b414268dc302dc1ef4e65d0f296bae9845b6cd0bc81f70d19c8820c"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/Shafter_Round3.zip",
+    "bytes": 64264087,
+    "git_blob": "bd63266d7c88e1d6239286a9db610d857d413248",
+    "sha256": "488e76918fc60945bbb0edb56d48d038ec084559f31c4268a50ac55b8eb85929"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Raw Data from Nodes/Shafter_Round4.zip",
+    "bytes": 77676966,
+    "git_blob": "cf5078d4f25bc66d27aabc2e476d44154b41ad56",
+    "sha256": "128fb9b7ac37020d465bb7e1b3cd4cf98fd542eed7f96760fe3ca46b15f0449d"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Reference Data/First Rotation.zip",
+    "bytes": 6072915,
+    "git_blob": "35c3aece6cd0cde04292c3eeced211d6ff5b4f91",
+    "sha256": "859a48f1165f48205ce38a2bf5c0eee88e1409ef8bb6c99505ebc60f133d6cb5"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Reference Data/Fourth Rotation.zip",
+    "bytes": 15117970,
+    "git_blob": "4e71caa04a5734df50fc38eb76bc76975932d6f4",
+    "sha256": "bf55b51cba526153315a322fa5af0595c3757e0f348176f9d4e2f59e523ee639"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Reference Data/README.txt",
+    "bytes": 448,
+    "git_blob": "3a34d39ada120befda267c80b5a9bbc30e50f44b",
+    "sha256": "0ad3f7997b08b020571ece7780a27192a432a25bb0760a629a8fb81940ca35b8"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Reference Data/Second Rotation.zip",
+    "bytes": 6187311,
+    "git_blob": "c7de7a23f505567d071f2ddead6dc4ef88508a24",
+    "sha256": "fc9890c51d610cfb8b890aad9708b140172adc8dd814a66a20cf3f2610404544"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/Reference Data/Third Rotation.zip",
+    "bytes": 13785056,
+    "git_blob": "da224c45f264522dcf8873a3bca46edc0d6bc883",
+    "sha256": "e224391cc04d694c012e96a1f1dc3bbe017f24bf918de0af49eb168427531192"
+  },
+  {
+    "source": "MetaSenseData/San Diego Deployment/San Diego Deployment Overview.docx",
+    "bytes": 7903,
+    "git_blob": "7ec0556c88501c7963c13c71fb837aa161e7c834",
+    "sha256": "d0ebe3f9abefdcea0981bdc7af0c4b065a85453cb2b850a0a28c9e333514d7e8"
+  }
+]

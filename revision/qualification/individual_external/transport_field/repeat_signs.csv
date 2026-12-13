@@ -1,0 +1,25 @@
+study,physical_id,first_site,later_site,first_arrival,later_arrival,first_H_benefit,later_H_benefit,first_F_benefit,later_F_benefit
+California_MetaSense,California_MetaSense::Board11,Donovan,El Cajon,2017-10-24 20:00:00,2017-12-14 19:00:00,False,True,True,False
+California_MetaSense,California_MetaSense::Board12,Donovan,El Cajon,2017-10-24 20:00:00,2017-12-14 19:00:00,False,True,False,False
+California_MetaSense,California_MetaSense::Board13,Donovan,El Cajon,2017-10-24 20:00:00,2017-12-14 19:00:00,False,True,False,False
+California_MetaSense,California_MetaSense::Board17,Shafter,Donovan,2017-10-19 22:00:00,2018-01-25 20:00:00,True,True,False,False
+California_MetaSense,California_MetaSense::Board19,Shafter,Donovan,2017-10-19 22:00:00,2018-01-25 20:00:00,True,True,True,False
+California_MetaSense,California_MetaSense::Board21,Shafter,Donovan,2017-10-19 22:00:00,2018-01-25 20:00:00,True,True,False,False
+Rouen,Rouen::ASE10,Rouen-QDP,Rouen-SUD3,2021-12-01 16:00:00,2022-01-24 12:00:00,True,True,False,False
+Rouen,Rouen::ASE13,Rouen-SUD3,Rouen-QDP,2021-12-02 15:00:00,2022-01-24 13:00:00,False,False,False,False
+SensEURCity,SensEURCity::4043A7,ANT_REF_R802,ANT_REF_R801,2020-06-18 08:00:00,2021-02-17 13:00:00,True,False,False,True
+SensEURCity,SensEURCity::4043AE,ANT_REF_R804,ANT_REF_R801,2020-06-18 10:00:00,2021-02-17 12:00:00,True,False,False,True
+SensEURCity,SensEURCity::4047D7,ANT_REF_R817,ANT_REF_R801,2020-06-18 11:00:00,2021-02-17 13:00:00,True,True,False,True
+SensEURCity,SensEURCity::40499F,ANT_REF_R804,ANT_REF_R801,2020-06-18 09:00:00,2021-02-17 13:00:00,False,False,False,False
+SensEURCity,SensEURCity::4049A6,ANT_REF_R802,ANT_REF_R801,2020-06-18 13:00:00,2021-02-17 13:00:00,False,True,False,True
+SensEURCity,SensEURCity::40642B,ANT_REF_R811,ANT_REF_R801,2020-06-17 12:00:00,2021-02-17 12:00:00,False,False,False,True
+SensEURCity,SensEURCity::4065DA,ANT_REF_AL01,ANT_REF_R801,2020-06-17 11:00:00,2021-02-18 12:00:00,True,False,False,True
+SensEURCity,SensEURCity::4065EA,ANT_REF_M802,ANT_REF_R801,2020-06-17 12:00:00,2021-02-17 12:00:00,False,False,False,True
+SensEURCity,SensEURCity::4067B3,ANT_REF_R805,ANT_REF_R801,2020-06-18 10:00:00,2021-02-17 12:00:00,True,False,False,True
+SensEURCity,SensEURCity::4067BD,ANT_REF_R803,ANT_REF_R801,2020-06-17 09:00:00,2021-02-17 11:00:00,True,True,False,False
+SensEURCity,SensEURCity::40817F,OSL_REF_SMS,OSL_REF_KVN,2020-11-19 14:00:00,2021-03-10 11:00:00,True,True,False,False
+SensEURCity,SensEURCity::428164,ZAG_REF_ZAG1,ZAG_REF_IMI,2020-07-15 09:00:00,2021-03-02 12:00:00,True,False,False,False
+SensEURCity,SensEURCity::64C225,ZAG_REF_ZAG3,ZAG_REF_IMI,2020-07-15 10:00:00,2021-03-02 12:00:00,True,False,False,False
+SensEURCity,SensEURCity::64CB6D,OSL_REF_HJO,OSL_REF_KVN,2020-11-04 09:00:00,2021-03-10 11:00:00,True,True,False,False
+SensEURCity,SensEURCity::64E9C5,OSL_REF_BRS,OSL_REF_KVN,2020-11-19 15:00:00,2021-03-10 14:00:00,True,True,False,False
+SensEURCity,SensEURCity::65063E,OSL_REF_BRS,OSL_REF_KVN,2020-11-19 13:00:00,2021-03-10 14:00:00,True,True,False,False

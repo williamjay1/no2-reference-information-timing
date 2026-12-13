@@ -1,0 +1,6 @@
+kind,field_reason,n
+first_move,,33
+first_move,fewer than 72 paired source measurements or unlinked source,1
+first_move,under 168 common field hours,5
+later_move,,29
+later_move,under 168 common field hours,1

@@ -1,0 +1,15 @@
+calendar_id,hours,separation_h,a,a_choose_full,a_full,a_common,b,b_choose_full,b_full,b_common,opposite,both_correct
+California_MetaSense|Donovan|transport|1,474,0.0,California_MetaSense::Board11,True,10.352299337396254,11.782595992636992,California_MetaSense::Board12,True,11.752108976355993,12.45058196172307,False,True
+California_MetaSense|Donovan|transport|1,474,0.0,California_MetaSense::Board11,True,10.352299337396254,11.782595992636992,California_MetaSense::Board13,True,11.77426887980136,13.18860282132004,False,True
+California_MetaSense|Donovan|transport|1,474,0.0,California_MetaSense::Board12,True,11.752108976355993,12.45058196172307,California_MetaSense::Board13,True,11.77426887980136,13.18860282132004,False,True
+California_MetaSense|Shafter|transport|1,467,0.0,California_MetaSense::Board15,True,6.647058671757593,8.542818714125026,California_MetaSense::Board18,True,6.781593380904627,8.391213507476246,False,True
+California_MetaSense|Shafter|transport|1,467,0.0,California_MetaSense::Board15,True,6.647058671757593,8.542818714125026,California_MetaSense::Board20,True,7.319231452310997,8.921211368885375,False,True
+California_MetaSense|Shafter|transport|1,465,0.0,California_MetaSense::Board17,True,8.889304608110601,9.571040835831765,California_MetaSense::Board19,True,9.054728586507645,9.701844767063246,False,True
+California_MetaSense|Shafter|transport|1,465,0.0,California_MetaSense::Board17,True,8.889304608110601,9.571040835831765,California_MetaSense::Board21,True,9.056979890152283,9.719561873139327,False,True
+California_MetaSense|Shafter|transport|1,483,0.0,California_MetaSense::Board18,True,6.923421964555767,8.267991785342714,California_MetaSense::Board20,True,7.34598359624033,8.782868033290804,False,True
+California_MetaSense|Shafter|transport|1,465,0.0,California_MetaSense::Board19,True,9.054728586507645,9.701844767063246,California_MetaSense::Board21,True,9.056979890152283,9.719561873139327,False,True
+Rouen|Rouen-QDP|transport|1,217,283.0,Rouen::ASE10,True,3.89188423146834,8.73129484274071,Rouen::ASE4,True,8.721331274722663,8.064790467002606,True,False
+Rouen|Rouen-SUD3|transport|1,214,259.0,Rouen::ASE12,True,6.882001215887395,6.3811496054252945,Rouen::ASE13,True,7.080338244119357,6.755643529181653,False,False
+SensEURCity|ANT_REF_R802|transport|1,486,5.0,SensEURCity::4043A7,True,9.180139684026532,14.750484471204341,SensEURCity::4049A6,True,4.181811805083911,6.586327229368172,False,True
+SensEURCity|ANT_REF_R804|transport|1,493,1.0,SensEURCity::4043AE,True,5.17660306678008,6.357240585107705,SensEURCity::40499F,True,5.453173829067311,7.63380009490773,False,True
+SensEURCity|OSL_REF_BRS|transport|1,497,2.0,SensEURCity::64E9C5,True,2.2113580084817124,5.012443159040293,SensEURCity::65063E,True,1.859505527006229,5.935819177639786,False,True

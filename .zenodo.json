@@ -1,0 +1,19 @@
+{
+  "title": "NO2 Reference Information Timing: Calibration and Reproduction Code",
+  "description": "Code and computational results supporting retrospective evaluation of reference timing and device calibration. Version 1.1.0 adds matched reference budget comparisons, hourly squared losses, reference request and access audits, derived per-device results, and offline verification for the first-transfer analysis. It retains the QUANT scheduling code. See the README for the original numerical archive and source-specific reconstruction.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Zhang, Junjie",
+      "affiliation": "Shanghai International Studies University",
+      "orcid": "0009-0004-8821-4018"
+    }
+  ],
+  "keywords": [
+    "nitrogen dioxide",
+    "sensor calibration",
+    "reference scheduling",
+    "delayed observations"
+  ]
+}

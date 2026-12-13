@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "Please cite this software and credit the QUANT data source when reusing its derivatives."
 type: software
 title: "NO2 Reference Information Timing: Calibration and Reproduction Code"
-version: 0.6.0
+version: 1.1.0
 repository-code: "https://github.com/williamjay1/no2-reference-information-timing"
-date-released: 2026-10-01
+date-released: 2026-12-14
 authors:
   - family-names: Zhang
     given-names: Junjie
